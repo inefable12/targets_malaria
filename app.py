@@ -5,7 +5,7 @@ import zipfile
 import requests
 import streamlit as st
 
-st.set_page_config(page_title="PDB Search & Downloader", page_icon="🧬", layout="centered")
+st.set_page_config(page_title="Buscador de proteinas en PDB", page_icon="🧬", layout="centered")
 st.title("🧬 PDB Search & Ligand Report")
 st.write("Busca proteínas por nombre en el Protein Data Bank, descarga sus estructuras y genera un reporte de ligandos.")
 
