@@ -6,7 +6,7 @@ import requests
 import streamlit as st
 
 st.set_page_config(page_title="Buscador de proteinas en PDB", page_icon="🧬", layout="centered")
-st.title("🧬 PDB Search & Ligand Report")
+st.title("🧬 Buscador de proteinas en PDB")
 st.write("Busca proteínas por nombre en el Protein Data Bank, descarga sus estructuras y genera un reporte de ligandos.")
 
 # Inicializar estado de sesión para conservar los resultados de búsqueda
