@@ -8,6 +8,7 @@ import streamlit as st
 st.set_page_config(page_title="Buscador de proteinas en PDB", page_icon="🧬", layout="centered")
 st.title("🧬 Buscador de proteinas en PDB")
 st.write("Busca proteínas por nombre en el Protein Data Bank, descarga sus estructuras y genera un reporte de ligandos.")
+st.write("Dr. Jesus Alvarado")
 
 # Inicializar estado de sesión para conservar los resultados de búsqueda
 if "found_ids" not in st.session_state:
